@@ -1,2 +1,2 @@
 Welcome to the database wiki!
-I have made a video discussing changes for my slime. Showing a bit of where i got stuck on flying and how I have been learning and parsing the code/database for this project. Link: _not uploaded yet. currently 29% should be done 1-2am link here soon___ 
+I have made a video discussing changes for my slime. Showing a bit of where i got stuck on flying and how I have been learning and parsing the code/database for this project. Link: https://youtu.be/K450iv8q9n4
